@@ -1,5 +1,10 @@
 #include <stdio.h>
 
+int calcularPromedio(int total, int n) // Funcion Calcular Promedio
+{
+    return total / n;
+}
+
 int main()
 {
     // 1. Inicializacion
@@ -20,6 +25,13 @@ int main()
     int promedio;
     int porcentaje;
     int i;
+
+    printf("---------- Server Load ----------\n");
+
+    printf("Cantidad de Servidores: %d\n", n);
+    printf("Limite de Alerta: %d%%\n", limite);
+
+    printf("\n----- ESTADO DE LOS SERVIDORES -----\n");
 
     // 2. Procesamiento de Datos
 
@@ -42,15 +54,32 @@ int main()
         if (carga[i] >= limite) // Identificacion Servidores En Alerta
         {
             alertas++;
+            printf("Servidor %d: %d%% | ALERTA\n", i + 1, carga[i]);
+        }
+        else
+        {
+            printf("Servidor %d: %d%% | NORMAL\n", i + 1, carga[i]);
         }
 
 
     }
 
-    printf("Suma Total de Cargas: %d\n", total);
+    promedio = calcularPromedio(total, n);
+    porcentaje = (alertas * 100) / n;
+
+    printf("\n----- RESUMEN ESTADISTICO -----\n");
+
+    printf("Carga Promedio: %d%%\n", promedio);
     printf("Carga Maxima: %d%% (Servidor %d)\n", maximo, idMax + 1);
     printf("Carga Minima: %d%% (Servidor %d)\n", minimo, idMin + 1);
-    printf("Cantidad de Servidores en Alerta: %d\n", alertas);
+
+    printf("Servidores en Alertas: %d de %d\n", alertas, n);
+    printf("Servidores Normales: %d de %d\n", n - alertas, n);
+    printf("Porcentaje de Alertas: %d%%\n", porcentaje);
+
+    printf("-------------------------------------------\n");
+
+
 
 
     return 0;
