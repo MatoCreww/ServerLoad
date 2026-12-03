@@ -1,0 +1,19 @@
+# Compiled Files
+*.exe
+*.o
+*.out
+*.obj
+
+# Build Directories
+build/
+bin/
+
+# VSCode Configuration
+.vscode/
+
+# Simulator Files
+*.jar
+
+# Operating System Files
+.DS_Store
+Thumbs.db
