@@ -9,7 +9,7 @@ int main()
 {
     // 1. Inicializacion
 
-    int carga[5] = {35, 85, 65, 95, 45};
+    int carga[5] = {65, 85, 35, 95, 45};
     int n = 5;
     int limite = 80;
 
