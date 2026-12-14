@@ -79,37 +79,3 @@ incrementar:
 fin_ciclo:
     # Cantidad Servidores Normales
     sub $t3, $s1, $s4
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
